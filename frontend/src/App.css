@@ -1,0 +1,402 @@
+.landingPageContainer {
+  width: 100vw;
+  height: 100vh;
+  background: url("/public/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+}
+
+.landingPageContainer nav {
+  padding-inline: 1.2rem;
+  padding-block: 1.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.landingPageContainer nav h2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.landingPageContainer nav .navlist {
+  display: flex;
+  gap: 1.6rem;
+  cursor: pointer;
+}
+
+.navlist {
+    display: flex;
+    align-items: center;
+}
+
+.navlist p {
+    margin: 0;
+}
+
+.landingPageContainer nav .navlist div[role='button'] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #D97500;
+    color: white;
+    padding: 0 18px;
+    height: 40px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.landingMainContainer {
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 3rem;
+  height: 80vh;
+  align-items: center;
+}
+
+.landingMainContainer>div:nth-child(1) {
+  font-size: 2.2rem;
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] {
+  background: #D97500;
+  width: fit-content;
+  padding: 1rem;
+  border-radius: 20px;
+  margin-top: 1.9rem;
+}
+
+.landingMainContainer>div:nth-child(1) div[role='button'] a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.7rem;
+}
+
+.landingMainContainer>div:nth-child(2) img {
+  height: 70vh;
+  width: auto;
+}
+
+.navBar {
+  height: 72px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60px;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.navBar h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.navBar>div:last-child {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.navBar p {
+  display: none;
+}
+
+.navBar button {
+  color: white !important;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 8px !important;
+  padding: 8px 18px !important;
+  text-transform: none !important;
+}
+
+.meetContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 90px 8% 0;
+  background: url("/public/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.leftPanel {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.heroCard {
+  max-width: 560px;
+}
+
+.badge {
+  color: #ff9838;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 18px;
+}
+
+.heroCard h1 {
+  color: white;
+  font-size: 64px;
+  line-height: 1.15;
+  margin: 0;
+  font-weight: 700;
+}
+
+.heroCard h1 span {
+  color: #D97500;
+}
+
+.heroCard p {
+  max-width: 520px;
+  color: rgba(255,255,255,.8);
+  font-size: 20px;
+  line-height: 1.7;
+  margin: 28px 0 35px;
+}
+
+.rightPanel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.meetingCard {
+  width: 100%;
+  max-width: 430px;
+  padding: 36px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+}
+
+.meetingCard h2 {
+  color: white;
+  margin: 0;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.meetingCard p {
+  color: rgba(255,255,255,.75);
+  margin: 12px 0 28px;
+  line-height: 1.6;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 24px 0;
+  color: rgba(255,255,255,.6);
+  font-size: 13px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(255,255,255,.15);
+}
+
+.divider span {
+  margin: 0 12px;
+} 
+
+.meetingCard .newMeetingBtn {
+  width: 100%;
+  height: 54px;
+  margin-bottom: 20px;
+  background: #D97500 !important;
+  color: white !important;
+  text-transform: none !important;
+  border-radius: 10px !important;
+  font-size: 16px !important;
+  box-shadow: none !important;
+}
+
+.meetingCard .newMeetingBtn:hover {
+  background: #c46b00 !important;
+}
+
+.meetingCard .MuiOutlinedInput-root {
+  background: white;
+  border-radius: 10px;
+}
+
+.meetingCard .MuiTextField-root {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.joinMeetingBtn {
+  width: 100%;
+  height: 54px;
+  background: #D97500 !important;
+  color: white !important;
+  text-transform: none !important;
+  border-radius: 10px !important;
+  font-size: 16px !important;
+  box-shadow: none !important;
+}
+
+.joinMeetingBtn:hover {
+  background: #c46b00 !important;
+}
+
+@media (max-width: 1000px) {
+  .meetContainer {
+    flex-direction: column-reverse;
+    justify-content: center;
+    text-align: center;
+    gap: 50px;
+    padding: 120px 30px 40px;
+  }
+
+  .leftPanel,
+  .rightPanel {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .heroCard {
+    max-width: 100%;
+  }
+
+  .heroCard h1 {
+    font-size: 42px;
+  }
+
+  .heroCard p {
+    max-width: 100%;
+    font-size: 17px;
+  }
+
+  .meetingCard {
+    max-width: 100%;
+    padding: 30px 24px;
+  }
+
+  .navBar {
+    padding: 0 20px;
+  }
+
+  .navBar h2 {
+    font-size: 28px;
+  }
+}
+
+.historyContainer {
+  min-height: 100vh;
+  background: url("/public/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.historyContent {
+  padding: 110px 8% 60px;
+}
+
+.historyHeader {
+  margin-bottom: 40px;
+}
+
+.historyHeader h1 {
+  color: white;
+  font-size: 52px;
+  margin-bottom: 12px;
+}
+
+.historyHeader p {
+  color: rgba(255,255,255,.75);
+  font-size: 18px;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.historyCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 28px;
+  border-radius: 14px !important;
+  background: rgba(20,20,20,.55) !important;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+.historyCode {
+  color: white;
+  font-size: 20px !important;
+  font-weight: 600 !important;
+}
+
+.historyDate {
+  color: rgba(255,255,255,.65);
+  margin-top: 6px !important;
+}
+
+.historyCard button {
+  background: #D97500 !important;
+  text-transform: none !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+.historyCard button:hover {
+  background: #c46b00 !important;
+}
+
+.emptyHistory {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.emptyHistory h2 {
+  color: white;
+}
+
+.emptyHistory p {
+  color: rgba(255,255,255,.7);
+}
+
+@media (max-width: 900px) {
+
+  .historyHeader {
+    text-align: center;
+  }
+
+  .historyHeader h1 {
+    font-size: 38px;
+  }
+
+  .historyCard {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .historyCard button {
+    width: 100%;
+  }
+
+}
