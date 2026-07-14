@@ -14,8 +14,9 @@ import ChatIcon from '@mui/icons-material/Chat';
 
 import styles from "../styles/videocomponent.module.css";
 
-const server_url = "http://localhost:8080";
+// const server_url = "http://localhost:8080";
 // const server_url = "https://convo-x-backend-pi.vercel.app";
+const server_url = "https://convox-backend-4hma.onrender.com";
 
 var connections = {};
 
